@@ -22,10 +22,10 @@ Los esquemas de base de datos deben estar creados con encoding LATIN9. Se define
 
 ## Diccionarios para búsqueda documental
 Para soportar la búsqueda documental en idioma español es necesario añadir los siguientes ficheros a la base de datos:
+* es_es.affix
+* es_es.dict
+* es_es.stop
 
-es_es.affix
-es_es.dict
-es_es.stop
 Estos ficheros se encuentran en el CD de distribución en la siguiente ruta: Plantillas BBDD Multientidad\PostgreSQL\posterior_igual_8.3\diccionarios_busqueda_documental
 
 Estos ficheros se deberán copiar al directorio /usr/share/postgresql/tsearch_data/
@@ -35,23 +35,27 @@ En la siguiente tabla se indica por cada esquema los scripts a ejecutar indicand
 
 Esquema	Scripts
 sigemAdmin	sigemAdmin/sigemAdmin.sql
-archivoDS_000	archivo/01.archivo-create-tables-postgres.sql
-archivo/02.archivo-create-indexes-postgres.sql
-archivo/03.archivo-insert-data-postgres.sql
-archivo/04.archivo-insert-text-postgres.sql
-archivo/05.archivo-create-functions-postgres.sql
-archivo/06.archivo-personalization-postgres.sql
-archivo/complementario/archivo-organizacion-bd/01.archivo-organizacion-bd-create-tablespostgres.sql
-archivo/complementario/archivo-organizacion-bd/02.archivo-organizacion-bd-create-indexespostgres.sql
-archivo/complementario/archivo-busqueda-documental/posterior_igual_8.3/01.archivo-createdocumentary-search-postgres.sql
-archivo/complementario/archivo-busqueda-documental/posterior_igual_8.3/02.archivo-insertdocumentary-search-postgres.sql
-eTramitacionDS_000	eTramitacion/01_create_tables.sql
-eTramitacion/02_create_indexes_constraints.sql
-eTramitacion/03_insert_data.sql
-eTramitacion/04_insert_data_tasks.sql
-csv/fwktd-csv-create.sql
-eTramitacion/05_insert_data_csv_fwktd_module.sql
-tramitadorDS_000	tramitador/01-create_tables.sql
+* archivoDS_000	
+** archivo/01.archivo-create-tables-postgres.sql
+** archivo/02.archivo-create-indexes-postgres.sql
+** archivo/03.archivo-insert-data-postgres.sql
+** archivo/04.archivo-insert-text-postgres.sql
+** archivo/05.archivo-create-functions-postgres.sql
+** archivo/06.archivo-personalization-postgres.sql
+** archivo/complementario/archivo-organizacion-bd/01.archivo-organizacion-bd-create-tablespostgres.sql
+** archivo/complementario/archivo-organizacion-bd/02.archivo-organizacion-bd-create-indexespostgres.sql
+** archivo/complementario/archivo-busqueda-documental/posterior_igual_8.3/01.archivo-createdocumentary-search-postgres.sql
+** archivo/complementario/archivo-busqueda-documental/posterior_igual_8.3/02.archivo-insertdocumentary-search-postgres.sql
+
+* eTramitacionDS_000	
+** eTramitacion/01_create_tables.sql
+** eTramitacion/02_create_indexes_constraints.sql
+** eTramitacion/03_insert_data.sql
+** eTramitacion/04_insert_data_tasks.sql
+** csv/fwktd-csv-create.sql
+** eTramitacion/05_insert_data_csv_fwktd_module.sql
+* tramitadorDS_000
+** tramitador/01-create_tables.sql
 tramitador/02-create_indexes_constraints.sql
 tramitador/03-create_sequences.sql
 tramitador/04-create_views.sql
