@@ -1,24 +1,26 @@
-Introducción
+# Introducción
 
-Visión general del sistema
+## Visión general del sistema
 AL SIGM es la plataforma de Tramitación Electrónica del MINETUR, solución integral para la tramitación electrónica de los procedimientos administrativos, que fomenta la interoperabilidad entre administraciones mediante su adaptación a estándares de comunicación así como la reutilización de recursos e información pública.
 
-Finalidad del documento
+## Finalidad del documento
 El presente documento contiene la información necesaria para configurar la base de datos Postgresql 9.0.3 para la correcta ejecución de las aplicaciones proporcionadas con AL SIGM.
 
-Definiciones y Abreviaturas
+## Definiciones y Abreviaturas
 A continuación se expone una tabla con los diferentes acrónimos y abreviaturas utilizados a lo largo del documento, con su correspondiente definición.
 
-Acrónimo / Abreviatura	Definición
+## Acrónimo / Abreviatura	Definición
 MINETUR	Ministerio de Industria, Energía y Turismo
 IECISA	Informática El Corte Inglés S.A.
 SIGM	Sistema Integrado de Gestión de Expedientes Modular
 AL	Administración Local
-Configuración de bases de datos
-Creación de esquemas
+
+# Configuración de bases de datos
+
+## Creación de esquemas
 Los esquemas de base de datos deben estar creados con encoding LATIN9. Se definen en el documento: Manual Instalación AL SIGM
 
-Diccionarios para búsqueda documental
+## Diccionarios para búsqueda documental
 Para soportar la búsqueda documental en idioma español es necesario añadir los siguientes ficheros a la base de datos:
 
 es_es.affix
@@ -28,7 +30,7 @@ Estos ficheros se encuentran en el CD de distribución en la siguiente ruta: Pla
 
 Estos ficheros se deberán copiar al directorio /usr/share/postgresql/tsearch_data/
 
-Ejecución manual de scripts para cada esquema
+## Ejecución manual de scripts para cada esquema
 En la siguiente tabla se indica por cada esquema los scripts a ejecutar indicando la ruta donde se encuentra cada script en la distribución de AL SIGM (se toma como directorio base el directorio Aplicaciones\Plantillas BBDD Multientidad\PostgreSQL):
 
 Esquema	Scripts
